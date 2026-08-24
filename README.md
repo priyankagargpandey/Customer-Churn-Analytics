@@ -1,4 +1,4 @@
-# 📊 Customer Churn Analytics
+
 
 ![Customer Churn Analytics with Python & Pandas](project_banner.png)
 
