@@ -1,5 +1,7 @@
 # 📊 Customer Churn Analytics
 
+![Customer Churn Analytics with Python & Pandas](project_banner.png)
+
 ### Exploratory Data Analysis using Python, Pandas, NumPy, Matplotlib & Seaborn
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
