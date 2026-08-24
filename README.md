@@ -132,7 +132,7 @@ Converted SeniorCitizen values from 0/1 into No/Yes
 
  The first analysis examines how many customers stayed with the company and how many customers churned.
 
- ![Customer Churn Distribution](assets/churn_distribution.png)
+ ![Customer Churn Distribution](churn_distribution.png)
 
 
 ## Key Insight
@@ -141,7 +141,7 @@ The majority of customers stayed with the company, while a smaller proportion of
 
 ## 2. Churn Percentage
 
-![Churn Percentage](assets/churn_percentage.png)
+![Churn Percentage](churn_percentage.png)
 
 ## Key Insight
 
@@ -150,7 +150,7 @@ The majority of customers stayed with the company, while a smaller proportion of
 
 ## 3. Churn by Gender
 
-![Churn by Gender](assets/churn_by_gender.png)
+![Churn by Gender](churn_by_gender.png)
 
  The analysis compares customer churn between male and female customers.
 
@@ -160,7 +160,7 @@ The difference in churn between male and female customers is relatively small co
 
 ## 4. Churn by Senior Citizen Status
 
-![Churn by Senior Citizen](assets/churn_by_Senior_Citizen.png)
+![Churn by Senior Citizen](churn_by_senior_citizen.png)
 
 ## Key Insight
 
@@ -175,7 +175,7 @@ The difference in churn between male and female customers is relatively small co
 
 ## 6. Churn by Contract Type
 
-![Churn by Contract](assets/churn_by_contract.png)
+![Churn by Contract](churn_by_contract.png)
 
 ## Key Insight
 
@@ -184,7 +184,7 @@ The difference in churn between male and female customers is relatively small co
 
 ## 7. Churn by Services
 
-![Churn by Services](assets/churn_by_services.png)
+![Churn by Services](churn_by_services.png)
 
  The project analyzes churn across multiple services:
 
@@ -204,7 +204,7 @@ The difference in churn between male and female customers is relatively small co
 
 ## 8. Churn by Payment Method
 
-![Churn by Payment Method](assets/churn_by_payment_method.png)
+![Churn by Payment Method](churn_by_payment_method.png)
 
 ## Key Insight
 
