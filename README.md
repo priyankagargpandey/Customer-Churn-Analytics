@@ -160,13 +160,15 @@ The difference in churn between male and female customers is relatively small co
 
 ## 4. Churn by Senior Citizen Status
 
-![Churn by Senior Citizen](churn_by_senior_citizen.png)
+![Churn by Senior Citizen](churn_rate_senior_citizen.png)
 
 ## Key Insight
 
  Senior-citizen customers show a comparatively higher churn percentage than non-senior customers.
 
 ## 5. Churn by Tenure
+
+![Churn by Tenure](churn_by_tenure.png)
 
 ## Key Insight
 
